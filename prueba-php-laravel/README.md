@@ -18,10 +18,12 @@ Este proyecto consta de dos partes: **Frontend** (React + Vite + TypeScript + Ta
 3. Configurar variables de entorno:
    Crear un archivo .env en la raíz copiando el contenido del archivo .env.example
 
-4. Crear migraciones:
+4. Crear base de datos para uso de migraciones.
+
+5. Crear migraciones:
     ```bash
    php artisan migrate
 
-5. Desplegar servidor:
+6. Desplegar servidor:
     ```bash
    php artisan serve
